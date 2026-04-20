@@ -1,0 +1,24 @@
+# Croma LED TV Scraper Project
+
+## Tech Stack
+- Python
+- Selenium
+- React.js
+
+## Features
+- Search TVs
+- Filter by brand
+- Filter by size
+- Filter by discount
+- Sort by price/rating/rank
+- Pagination
+- TV images
+
+## Run Backend
+cd backend
+python scraper.py
+
+## Run Frontend
+cd frontend
+npm install
+npm start
